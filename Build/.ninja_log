@@ -1,0 +1,9 @@
+# ninja log v6
+21	179	7622014566122791	CMakeFiles/RosettaDB.dir/Source/RosettaDB/Private/Main.c.obj	abc749d9c36a9df5
+3	183	7622014565943623	CMakeFiles/RosettaDB.dir/Source/RosettaDB/Private/Database.c.obj	7059312f95e74555
+183	314	7622014567745984	RosettaDB.exe	3de925746cf7ff50
+29	446	7622062733254891	CMakeFiles/RosettaDB.dir/Source/RosettaDB/Private/Main.c.obj	abc749d9c36a9df5
+11	451	7622062733078902	CMakeFiles/RosettaDB.dir/Source/RosettaDB/Private/Database.c.obj	7059312f95e74555
+451	693	7622062737486030	RosettaDB.exe	3de925746cf7ff50
+3	178	7622062959711366	CMakeFiles/RosettaDB.dir/Source/RosettaDB/Private/Main.c.obj	abc749d9c36a9df5
+179	312	7622062961451074	RosettaDB.exe	3de925746cf7ff50

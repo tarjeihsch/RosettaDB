@@ -1,0 +1,3 @@
+C:/Workspace/RosettaDB/Build/CMakeFiles/RosettaDB.dir
+C:/Workspace/RosettaDB/Build/CMakeFiles/edit_cache.dir
+C:/Workspace/RosettaDB/Build/CMakeFiles/rebuild_cache.dir

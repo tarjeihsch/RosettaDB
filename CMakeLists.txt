@@ -1,20 +1,20 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(CDB)
+project(RosettaDB)
 
-file(GLOB_RECURSE CDB_SOURCE_FILES
-    "Source/CDB/Private/*.c"
+file(GLOB_RECURSE RDB_SOURCE_FILES
+    "Source/RosettaDB/Private/*.c"
 )
 
-file(GLOB_RECURSE CDB_HEADER_FILES
-    "Source/CDB/Public/*.h"
+file(GLOB_RECURSE RDB_HEADER_FILES
+    "Source/RosettaDB/Public/*.h"
 )
 
-add_executable(CDB ${CDB_SOURCE_FILES} ${CDB_HEADER_FILES})
+add_executable(RosettaDB ${RDB_SOURCE_FILES} ${RDB_HEADER_FILES})
 
-target_include_directories(CDB
-    PUBLIC Source/CDB/Public
-    PRIVATE Source/CDB/Private
+target_include_directories(RosettaDB
+    PUBLIC Source/RosettaDB/Public
+    PRIVATE Source/RosettaDB/Private
 )
 
-target_compile_features(CDB PRIVATE c_std_11)
+target_compile_features(RosettaDB PRIVATE c_std_11)

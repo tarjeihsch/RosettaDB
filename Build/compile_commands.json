@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Workspace/RosettaDB/Build",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -IC:/Workspace/RosettaDB/Source/RosettaDB/Public -IC:/Workspace/RosettaDB/Source/RosettaDB/Private -g -o CMakeFiles\\RosettaDB.dir\\Source\\RosettaDB\\Private\\Database.c.obj -c C:\\Workspace\\RosettaDB\\Source\\RosettaDB\\Private\\Database.c",
+  "file": "C:\\Workspace\\RosettaDB\\Source\\RosettaDB\\Private\\Database.c",
+  "output": "CMakeFiles\\RosettaDB.dir\\Source\\RosettaDB\\Private\\Database.c.obj"
+},
+{
+  "directory": "C:/Workspace/RosettaDB/Build",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -IC:/Workspace/RosettaDB/Source/RosettaDB/Public -IC:/Workspace/RosettaDB/Source/RosettaDB/Private -g -o CMakeFiles\\RosettaDB.dir\\Source\\RosettaDB\\Private\\Main.c.obj -c C:\\Workspace\\RosettaDB\\Source\\RosettaDB\\Private\\Main.c",
+  "file": "C:\\Workspace\\RosettaDB\\Source\\RosettaDB\\Private\\Main.c",
+  "output": "CMakeFiles\\RosettaDB.dir\\Source\\RosettaDB\\Private\\Main.c.obj"
+}
+]
